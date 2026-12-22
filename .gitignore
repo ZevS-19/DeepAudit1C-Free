@@ -1,0 +1,39 @@
+# Deny by default. Allow only the reviewed Free distribution and test sources.
+/*
+!/.gitignore
+!/Рабочая/
+/Рабочая/*
+!/Рабочая/BUILD_MANIFEST.json
+!/Рабочая/CHANGELOG.md
+!/Рабочая/DeepAudit1C_BackupAudit_v1.1.0.ps1
+!/Рабочая/DeepAudit1C_FreeEvidence_v1.1.0.ps1
+!/Рабочая/DeepAudit1C_RDPAudit_v1.3.1.ps1
+!/Рабочая/DeepAudit1C_ServiceAudit_v1.0.1.ps1
+!/Рабочая/DeepAudit1C_WebAudit_v1.4.2.ps1
+!/Рабочая/DeepAudit1C_WindowsAudit_v1.1.1.ps1
+!/Рабочая/DeepAudit1C_v4.12.0.bat
+!/Рабочая/DeepAudit1C_v4.12.0.ps1
+!/Рабочая/README.md
+!/Рабочая/SHA256SUMS.txt
+
+!/Тесты/
+/Тесты/*
+!/Тесты/RUN_LOCAL.ps1
+!/Тесты/TEST_FREE_4.12.ps1
+!/Тесты/TEST_FREE_ACCEPTANCE.ps1
+
+# Five reviewed zero-byte placeholders for the disk-scan test.
+# The regression scripts create the junction and registration-log fixture locally.
+!/Тесты/fixtures/
+/Тесты/fixtures/**
+!/Тесты/fixtures/first/
+!/Тесты/fixtures/middle/
+!/Тесты/fixtures/last/
+!/Тесты/fixtures/outside/
+!/Тесты/fixtures/first/one.1cd
+!/Тесты/fixtures/first/two.dt
+!/Тесты/fixtures/middle/three.dt
+!/Тесты/fixtures/last/four.1cd
+!/Тесты/fixtures/outside/secret.dt
+
+!/.gitattributes
